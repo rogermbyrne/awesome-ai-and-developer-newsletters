@@ -1,6 +1,6 @@
 # React newsletters to sponsor
 
-6 newsletters on React, React Native and Next.js. Sorted by public size band, then A to Z. Recency and size-band rules are on the [index](../README.md).
+6 newsletters on React, React Native and Next.js. Sorted by public size band, then A to Z. Recency and size-band rules are on the [index](../README.md). More React sponsorship options are on the [React newsletters page on BuySellAds Discover](https://www.buysellads.com/discover/audiences/react-newsletters?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters).
 
 2 in 25k to 100k, 1 in 5k to 25k, 1 in under 5k, 2 in unknown.
 

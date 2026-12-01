@@ -1,8 +1,8 @@
 # AI and developer newsletters to sponsor in 2027
 
-185 developer newsletters and AI newsletters, current as of November 2026, for anyone planning a sponsorship in 2027. Open a topic page, or the list of titles with a public audience of 100,000 or more. For placements and audience details on the titles BuySellAds sells, see [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters).
+185 developer newsletters and AI newsletters, current as of December 2026, for anyone planning a sponsorship in 2027. Open a topic page, or the list of titles with a public audience of 100,000 or more. For placements and audience details on the titles BuySellAds sells, see [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters).
 
-Every newsletter here sent an issue in the 90 days before November 26, 2026. The exception is daily.dev Digest, which has no public archive; its current sending is inferred from a live booking page on the publisher's site, checked November 26, 2026. Size bands use only the subscriber or reader figure the publisher states in public, or the one on its BuySellAds Discover page, both read in November 2026. No public number? It goes under unknown. We don't guess. Sources and last-issue dates are in [data/newsletters.csv](data/newsletters.csv).
+Every newsletter here sent an issue in the 90 days before December 1, 2026. The exception is daily.dev Digest, which has no public archive; its current sending is inferred from a live booking page on the publisher's site, checked December 1, 2026. Size bands use only the subscriber or reader figure the publisher states in public, or the one on its BuySellAds Discover page, both read in November 2026 and rechecked on December 1, 2026. No public number? It goes under unknown. We don't guess. Sources and last-issue dates are in [data/newsletters.csv](data/newsletters.csv).
 
 BuySellAds keeps this list, and we sell sponsorships in some of these titles. If the name links to a BuySellAds Discover page, that's one we sell. We also sell Laravel News and This Week In React, but they don't have Discover pages yet, so those names go to the publisher's site, same as everyone else. The CSV flags them.
 
@@ -36,13 +36,13 @@ BuySellAds keeps this list, and we sell sponsorships in some of these titles. If
 
 ## Browse by audience size
 
-Size bands come from public subscriber or reader figures, read in November 2026. Publishers count differently: readers, active subscribers, or, in TLDR's case, a total across editions. The 100k+ band has its own page. Everything else is on the topic pages, in the same order.
+Size bands come from public subscriber or reader figures, read in November 2026 and rechecked on December 1, 2026. Publishers count differently: readers, active subscribers, or, in TLDR's case, a total across editions. The 100k+ band has its own page. Everything else is on the topic pages, in the same order.
 
 | Public audience | Newsletters | Page |
 | --- | ---: | --- |
 | 100k+ | 53 | [Largest developer newsletters](lists/largest-developer-newsletters.md) |
-| 25k to 100k | 28 | [Browse by topic](#browse-by-topic) |
-| 5k to 25k | 16 | [Browse by topic](#browse-by-topic) |
+| 25k to 100k | 29 | [Browse by topic](#browse-by-topic) |
+| 5k to 25k | 15 | [Browse by topic](#browse-by-topic) |
 | under 5k | 6 | [Browse by topic](#browse-by-topic) |
 | unknown (no public figure) | 82 | [Browse by topic](#browse-by-topic) |
 

@@ -1,6 +1,6 @@
 # Largest developer newsletters
 
-53 developer, tech and AI newsletters with a public audience of 100,000 or more, listed A to Z. The figure is the publisher's own public number, or the one on its BuySellAds Discover page, read in November 2026. These counts are not comparable across publishers. Recency rules are on the [index](../README.md).
+53 developer, tech and AI newsletters with a public audience of 100,000 or more, listed A to Z. The figure is the publisher's own public number, or the one on its BuySellAds Discover page, read in November 2026 and rechecked on December 1, 2026. These counts are not comparable across publishers. Recency rules are on the [index](../README.md).
 
 | Name | Topic | What it covers | Audience size band | Frequency | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | [Deep Learning Weekly](https://www.deeplearningweekly.com/) | AI news and research | Deep learning papers, tools and industry news. | 100k+ | Weekly | [Site](https://www.deeplearningweekly.com/) |
 | [Engineering Leadership](https://newsletter.eng-leadership.com/) | Engineering leadership | Gregor Ojstersek on growing as an engineering manager and leader. | 100k+ | Weekly | [Site](https://newsletter.eng-leadership.com/) |
 | [Finxter AI](https://www.buysellads.com/discover/finxter-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) | Python | Python and AI tutorials and news for developers. | 100k+ | Weekly | [Discover](https://www.buysellads.com/discover/finxter-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) |
-| [Forward Future](https://forwardfuture.ai/) | AI news and research | Matthew Berman's AI news digest, with tools and model updates. | 100k+ | Daily | [Site](https://forwardfuture.ai/) |
+| [Forward Future](https://forwardfuture.com/) | AI news and research | Matthew Berman's AI news digest, with tools and model updates. | 100k+ | Daily | [Site](https://forwardfuture.com/) |
 | [Future Tools](https://www.buysellads.com/discover/future-tools-by-matt-wolfe?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) | AI news and research | Matt Wolfe's roundup of new AI tools and the news behind them. | 100k+ | Wednesdays and Fridays | [Discover](https://www.buysellads.com/discover/future-tools-by-matt-wolfe?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) |
 | [Import AI](https://importai.substack.com/) | AI news and research | AI research summaries with policy notes. | 100k+ | Weekly | [Site](https://importai.substack.com/) |
 | [Indie Hackers](https://www.buysellads.com/discover/indie-hackers?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) | Startups and tech news | Stories and tactics from founders building profitable online businesses. | 100k+ | Mondays, Wednesdays and Fridays | [Discover](https://www.buysellads.com/discover/indie-hackers?utm_source=github&utm_medium=referral&utm_campaign=awesome-newsletters) |
